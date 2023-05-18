@@ -75,26 +75,33 @@ if you want to use a HDMI (Touch-) Display, please install The Touch-Display Plu
 bash NR1-UI/install.sh
 
 
-Now just do a reboot:
+### Now just do a reboot:
 
 reboot
+
 
 Here you are, all installed ;)
 If something is wrong:
 check the journal!
-For NR1UI:
+
+
+### For NR1UI:
+
 
 sudo journalctl -fu nr1ui.service
 
-For Cava1:
+
+### For Cava1:
 
 sudo journalctl -fu cava1.service
 
-For Cava2:
+
+### For Cava2:
 
 sudo journalctl -fu cava2.service
 
-Stop the service (the program):
+
+### Stop the service (the program):
 
 sudo systemctl stop nr1ui.service
 -or-
@@ -102,7 +109,8 @@ sudo systemctl stop cava1.service
 -or-
 sudo systemctl stop cava2.service
 
-Start the service (the program):
+
+### Start the service (the program):
 
 sudo systemctl start nr1ui.service
 -or-
